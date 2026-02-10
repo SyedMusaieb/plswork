@@ -1,0 +1,7 @@
+{
+  "name": "guardian",
+  "description": "A sleek, noir-themed study companion featuring Elara — your super hot, super cute wife and personal tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,23 @@
+
+{
+  "name": "Late Night Tutor",
+  "short_name": "Elara",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "https://i.pinimg.com/originals/2c/80/d3/2c80d321503cb3562699a22cc37c688d.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://i.pinimg.com/originals/2c/80/d3/2c80d321503cb3562699a22cc37c688d.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
